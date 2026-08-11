@@ -19,7 +19,13 @@ redirect_from:
 
 # Updates
 
-* (24 Mar 2026) \[<em>Misc</em>\] 📝 We are organizing a workshop at [AIRoV 2026](https://airov.at/2026/) (13-15 April, Leoben), on the topic of “[Semantic Scene Representations](https://airov.at/2026/workshop/semreprob)”. If you are interested in our topics or anything relevant, please feel free to reach out to us during the conference.
+* (17 Jun 2026) \[<em>Paper</em>\] 🔔 Our manuscript "[A Height-Constrained 2-Point Minimal Solver for Pose Estimation
+from Active LED Markers with Event Cameras](https://arxiv.org/abs/2608.09520)" has been accepted to IEEE/RSJ International Conference on Intelligent Robots & Systems (IROS) 2026. Links: <a href="https://arxiv.org/pdf/2608.09520" target="_blank"><b>[PDF]</b></a> 
+
+* (15 Jun 2026) \[<em>Misc</em>\] 📝 Our research proposal for initial/seed funding support @ TU Graz has been granted. 
+
+* (24 Mar 2026) \[<em>Misc</em>\] 📝 We organized a workshop at [AIRoV 2026](https://airov.at/2026/) (13-15 April, Leoben), on the topic of “[Semantic Scene Representations](https://airov.at/2026/workshop/semreprob)”. 
+<!-- If you are interested in our topics or anything relevant, please feel free to reach out to us during the conference. -->
 <!-- find the scope of the workshop is highly relevant to your research fields, we would like to encourage you to submit and present your recent work (either published or fresh new) at our workshop ([Link](https://airov.at/2026/workshop/semreprob)). Submission Deadline: <b>14 Mar, 2026</b>. 
  -->
 
