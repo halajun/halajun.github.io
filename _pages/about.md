@@ -22,7 +22,7 @@ redirect_from:
 * (17 Jun 2026) \[<em>Paper</em>\] 🔔 Our manuscript "[A Height-Constrained 2-Point Minimal Solver for Pose Estimation
 from Active LED Markers with Event Cameras](https://arxiv.org/abs/2608.09520)" has been accepted to IEEE/RSJ International Conference on Intelligent Robots & Systems (IROS) 2026. <a href="https://arxiv.org/pdf/2608.09520" target="_blank"><b>[PDF]</b></a> 
 
-* (15 Jun 2026) \[<em>Misc</em>\] 📝 Our research proposal for initial/seed funding support in the field of expertise information, communication & computing ([FoE-ICC](https://www.tugraz.at/en/research/research-at-tu-graz/fields-of-expertise/information-communication-computing)) has been granted. 
+* (15 Jun 2026) \[<em>Misc</em>\] 📝 Our research proposal for initial/seed funding support in the Field of Expertise: Information, Communication & Computing ([FoE-ICC](https://www.tugraz.at/en/research/research-at-tu-graz/fields-of-expertise/information-communication-computing)) has been granted. 
 
 * (24 Mar 2026) \[<em>Misc</em>\] 📝 We organized a workshop at [AIRoV 2026](https://airov.at/2026/) (13-15 April, Leoben), on the topic of “[Semantic Scene Representations](https://airov.at/2026/workshop/semreprob)”. 
 <!-- If you are interested in our topics or anything relevant, please feel free to reach out to us during the conference. -->
