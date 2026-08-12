@@ -24,7 +24,7 @@ from Active LED Markers with Event Cameras](https://arxiv.org/abs/2608.09520)" h
 
 * (15 Jun 2026) \[<em>Misc</em>\] 📝 Our research proposal for initial/seed funding in the Field of Expertise: Information, Communication & Computing ([FoE-ICC](https://www.tugraz.at/en/research/research-at-tu-graz/fields-of-expertise/information-communication-computing)) has been granted. 
 
-* (24 Mar 2026) \[<em>Misc</em>\] 💬 We organized a workshop at Austrian Symposium on AI, Robotics and Vision [(AIRoV) 2026](https://airov.at/2026/) (April, Leoben), on the topic of “[Semantic Scene Representations](https://airov.at/2026/workshop/semreprob)”. 
+* (14 Apr 2026) \[<em>Misc</em>\] 💬 We organized a workshop at Austrian Symposium on AI, Robotics and Vision [(AIRoV)](https://airov.at/2026/) 2026, Leoben, on the topic of “[Semantic Scene Representations](https://airov.at/2026/workshop/semreprob)”. 
 <!-- If you are interested in our topics or anything relevant, please feel free to reach out to us during the conference. -->
 <!-- find the scope of the workshop is highly relevant to your research fields, we would like to encourage you to submit and present your recent work (either published or fresh new) at our workshop ([Link](https://airov.at/2026/workshop/semreprob)). Submission Deadline: <b>14 Mar, 2026</b>. 
  -->
