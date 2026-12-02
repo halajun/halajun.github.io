@@ -19,7 +19,7 @@ redirect_from:
 
 # Updates
 
-* (02 Dec 2026) \[<em>Paper</em>\] 🔔 Our manuscript "[BudgetSplat: Budget-Controllable Generalizable Gaussian Splatting](https://arxiv.org/abs/2611.06593)" has been accepted to the Forty-First AAAI Conference on Artificial Intelligence (AAAI-27). <a href="https://arxiv.org/pdf/2611.06593" target="_blank"><b>[PDF]</b></a> 
+* (02 Dec 2026) \[<em>Paper</em>\] 🔔 Our work "[BudgetSplat: Budget-Controllable Generalizable Gaussian Splatting](https://arxiv.org/abs/2611.06593)" has been accepted to the Forty-First AAAI Conference on Artificial Intelligence (AAAI-27). <a href="https://arxiv.org/pdf/2611.06593" target="_blank"><b>[PDF]</b></a> 
 
 * (17 Jun 2026) \[<em>Paper</em>\] 🔔 Our manuscript "[A Height-Constrained 2-Point Minimal Solver for Pose Estimation
 from Active LED Markers with Event Cameras](https://arxiv.org/abs/2608.09520)" has been accepted to IEEE/RSJ International Conference on Intelligent Robots & Systems (IROS) 2026. <a href="https://arxiv.org/pdf/2608.09520" target="_blank"><b>[PDF]</b></a> 
